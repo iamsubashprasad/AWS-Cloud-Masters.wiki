@@ -35,5 +35,5 @@ Cloud computing is shared pools of configurable computer system resources and hi
     AWS Certified Developer - Associate
     AWS Certified Dev Ops - Professional
     
-![](C:\Users\subprasad\Desktop\AWS CERTIFICATION.JPG)
+
 
