@@ -19,6 +19,21 @@ Cloud computing is shared pools of configurable computer system resources and hi
 4. Easier Upgrades
 5. Reduce the need for on-premises resources.
 
-## **Introduction to AWS**
-1. Amazon Web Services(AWS) is a cloud service provider which provides compute, storage, networking and many other resources.
-2. We can say, AWS Cloud is a whole collection of worldwide distributed servers and services that are connected to the internet for consumption by customers.
+## **Why AWS Certifications are necessary**
+- Knowledge
+- Proof of Knowledge
+- Job Opportunities
+- Pay Increase
+- Confidence
+
+## **AWS Certifications Journey**
+### Solution Architect
+    AWS Certified Solution Architect - Associate
+    AWS Certified Solution Architect - Professional
+
+### Developer
+    AWS Certified Developer - Associate
+    AWS Certified Dev Ops - Professional
+    
+![](C:\Users\subprasad\Desktop\AWS CERTIFICATION.JPG)
+
